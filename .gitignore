@@ -1,0 +1,11 @@
+.DS_Store
+.direnv
+.env
+.env.*
+result
+result-*
+
+home/.config/gh/hosts.yml
+home/.config/zsh/secrets.zsh
+home/.ssh/*
+!home/.ssh/config

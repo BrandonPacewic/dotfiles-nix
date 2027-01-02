@@ -1,0 +1,38 @@
+[window]
+decorations = "none"
+dynamic_title = true
+startup_mode = "Windowed"
+
+[scrolling]
+history = 100000
+
+[mouse]
+hide_when_typing = true
+
+[font]
+size = 10.0
+
+[font.offset]
+x = 0
+y = 2
+
+[font.glyph_offset]
+x = 0
+y = 1
+
+[font.normal]
+family = "Hack Nerd Font"
+
+[cursor]
+unfocused_hollow = true
+thickness = 0.15
+
+[debug]
+persistent_logging = false
+log_level = "Off"
+render_timer = false
+
+[keyboard]
+bindings = [
+  { key = "Back", mods = "Command", chars = "\u0015" }, # ⌘ + Delete -> Delete whole line (Ctrl+U)
+]

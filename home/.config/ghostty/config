@@ -1,0 +1,47 @@
+font-family = "Hack Nerd Font"
+font-size = 10
+
+background-opacity = 1
+background = #16161e
+foreground = #c0caf5
+
+palette = 0=#15161e
+palette = 1=#f7768e
+palette = 2=#9ece6a
+palette = 3=#e0af68
+palette = 4=#7aa2f7
+palette = 5=#bb9af7
+palette = 6=#7dcfff
+palette = 7=#a9b1d6
+palette = 8=#414868
+palette = 9=#f7768e
+palette = 10=#9ece6a
+palette = 11=#e0af68
+palette = 12=#7aa2f7
+palette = 13=#bb9af7
+palette = 14=#7dcfff
+palette = 15=#c0caf5
+
+cursor-color = #7aa2f7
+cursor-text = #16161e
+selection-background = #33467c
+selection-foreground = #c0caf5
+
+adjust-cell-height = 2
+adjust-font-baseline = -1
+
+# Bytes, not lines.
+scrollback-limit = 104857600
+
+mouse-hide-while-typing = true
+
+cursor-style = block
+cursor-style-blink = false
+cursor-opacity = 1
+adjust-cursor-thickness = 15%
+
+fullscreen = false
+maximize = false
+window-decoration = none
+
+keybind = command+backspace=text:\x15
